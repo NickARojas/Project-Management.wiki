@@ -1,0 +1,19 @@
+![Digital Personal Assistant](https://lh5.googleusercontent.com/Y8-WAK6-bJD51d52Rq5JFFBLty8-HVfw7CTzxJbAlJwdmjZNjSL-fPb3OXA-dO6xi39LLsgAWr4HovdbZXi3pH4AXzkKZ4uo28UDnahvi7pcjel9pJM1H3Jih917n4784A)
+
+Siri, Apple's digital personal assistant, was first rolled out to the masses back in 2011. While this was not the first time that digital personal assistants were made available, the introduction of Siri did perhaps mark the first time that a digital personal assistant employed a truly human-sounding voice. Siri has grown up and now offers a wider range of functionality that can help you with a lot of things, but it is hardly alone in the digital personal assistants realm. From Microsoft's Cortana, to Google Assistant, to Amazon's Alexa, there are now quite a few options. As for which one is better...well, that’s a debate for another day. But it does make sense to take a closer look at the [overall benefits](https://www.fastcompany.com/90202770/are-smart-assistants-good-for-users-weighing-the-pros-and-cons) that you can get, particularly as it relates to your finances.
+
+## Free Up Time
+
+An old adage notes that time is money -- and there’s certainly truth to those words. One of the things that a digital personal assistant can do for you is free up your time. Leveraging things like artificial intelligence and automation, a digital personal assistant can handle certain tasks or chores, which include shopping for groceries and vacuuming your home, so that you can spend your time on other things. So if the idea of using technology to handle certain tasks appeals to you, look into how a digital personal assistant can make your life a little easier.
+
+## Budgeting Help
+
+The technology for digital personal assistants is improving by leaps and bounds, but they're not quite at the point right now where they can fill in as your financial advisor. Even so, there are ways they can help you on the finance front. For instance, you can use a digital personal assistant to gain basic financial tips, to locate financial apps that can help with setting up a budget, and even to find driving routes that will save you money by reducing how often you need to fill up at the gas station. Another way that a digital personal assistant can help you is by helping you to keep track of appointments with your accountant, loan provider, or bank.
+
+![Digital Personal Assistant](https://lh5.googleusercontent.com/1aYvXRP77mtgpeGCxFJ693X7McfRkjeGrE_QmKvEpsA5T05mKr8DokYE6W390hojBGi3Y7GRo9TQG0hwBEHNuM5DmhzKa_PvdjKX6FhcukukfNXbikNoMwhRfxvv-u0c5w)
+
+## Independence
+
+Another way that a digital personal assistant can save you money is by allowing you to live in your home longer. This benefit is more critical if you're elderly or otherwise have physical disabilities. A previous study indicates that the monthly median rate in the U.S. for a one-bedroom unit within an assisted living center is [$3,500](https://www.bankrate.com/finance/insurance/paying-for-assisted-living-1.aspx). It can be decidedly cheaper if you can maintain a greater sense of independence and remain in your own home. You can consider a digital personal assistant as a hands-free technology that can give some autonomy to people who otherwise would require a lot of assistance. This technology can keep tabs on your health and wellbeing, and this will ensure that third-party intervention can be obtained when necessary.
+
+These are some of the reasons why you should get a digital personal assistant. It’s a classic case of the technology of [the future being right here](https://www.loancenter.com/a-guide-to-the-personal-assistant-of-the-future/) and right now. Yes, the technology continues to get better as companies push the bounds of what is considered possible. But whatever the future brings, you can be sure there’s plenty available to benefit from now.
